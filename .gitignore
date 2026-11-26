@@ -3,6 +3,8 @@
 [Oo]bj/
 [Bb]uild/
 [Bb]uilds/
+[L]logs/
+[P]packages/
 Assets/AssetStoreTools*
 
 # Visual Studio cache directory
@@ -24,6 +26,7 @@ ExportedObj/
 *.pdb
 *.opendb
 *.VC.db
+*.DS_Store
 
 # Unity3D generated meta files
 *.pidb.meta
@@ -35,3 +38,9 @@ sysinfo.txt
 # Builds
 *.apk
 *.unitypackage
+Assets/LEGO/.DS_Store
+Packages/com.unity.lego.materials.zip
+Packages/com.unity.lego.modelimporter.zip
+/Packages
+/Logs
+Assets/LEGO/.DS_Store
